@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ressigniflix - Landing Page
 
-## Getting Started
+Landing page moderna e performática para o aplicativo Ressigniflix da Dra. Beatriz Tupinambá, especializada em menopausa e climatério.
 
-First, run the development server:
+## 🎨 Design
+
+- **Paleta de cores**: Branco, rosa, dourado, rosa claro e preto para contraste
+- **Layout**: Clean e performático
+- **Animações**: Botões animados e efeitos de scroll suaves
+- **Responsivo**: Totalmente adaptável para mobile, tablet e desktop
+
+## 🚀 Tecnologias
+
+- **Next.js 15** - Framework React com App Router
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS 4** - Estilização moderna
+- **Animações CSS** - Efeitos visuais suaves
+- **Intersection Observer** - Animações baseadas em scroll
+
+## 📱 Seções da Landing Page
+
+1. **Hero Section** - CTA principal com preço promocional
+2. **Curso Completo** - Apresentação do método
+3. **Módulos** - 6 módulos estruturados do curso
+4. **Especialistas** - Bônus com especialistas renomadas
+5. **Call to Action** - Convite para ação
+6. **Benefícios** - Lista de vantagens do aplicativo
+7. **Como Funciona** - 4 passos simples
+8. **Vídeos** - 8 vídeos do YouTube
+9. **Planos** - 3 opções de assinatura (Mensal, Semestral, Anual)
+10. **Sobre a Dra. Beatriz** - Credenciais e experiência
+11. **FAQ** - Perguntas frequentes
+12. **Suporte** - Canais de atendimento
+13. **Footer** - Informações de contato e links
+
+## 🛠️ Como executar
+
+### Pré-requisitos
+- Node.js 18+ 
+- npm ou yarn
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone [url-do-repositorio]
+
+# Entre na pasta do projeto
+cd ressigniflix
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no seu navegador para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Scripts disponíveis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Desenvolvimento
+npm run dev
 
-## Learn More
+# Build para produção
+npm run build
 
-To learn more about Next.js, take a look at the following resources:
+# Iniciar servidor de produção
+npm start
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Linting
+npm run lint
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Estrutura do Projeto
 
-## Deploy on Vercel
+```
+src/
+├── app/
+│   ├── globals.css      # Estilos globais e animações
+│   ├── layout.tsx       # Layout principal
+│   └── page.tsx         # Página principal
+└── components/
+    ├── Sections.tsx     # Componentes das seções principais
+    ├── PlanosSection.tsx # Seção de planos de preços
+    ├── FAQSection.tsx   # Seção de perguntas frequentes
+    └── Footer.tsx       # Rodapé
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Características Técnicas
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Performance**: Otimizado com Next.js 15 e Turbopack
+- **SEO**: Meta tags otimizadas para busca
+- **Acessibilidade**: Estrutura semântica e navegação por teclado
+- **Animações**: Efeitos suaves baseados em scroll
+- **Responsivo**: Design mobile-first
+
+## 📞 Contatos
+
+- **WhatsApp**: (19) 98166-7587
+- **Email**: suporte@ressignifiqueamenopausa.com
+- **Dra. Beatriz Tupinambá**: CRM 52829625
+
+## 📄 Licença
+
+© 2025 Todos os direitos reservados. Dra Beatriz Tupinambá

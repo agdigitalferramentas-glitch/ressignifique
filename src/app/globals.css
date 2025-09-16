@@ -1,26 +1,240 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1a1a1a;
+  --rose: #f43f5e;
+  --rose-light: #fce7f3;
+  --rose-dark: #e11d48;
+  --pink: #ec4899;
+  --pink-light: #fdf2f8;
+  --gray-light: #f8fafc;
+  --gray: #6b7280;
+  --gray-dark: #374151;
+  --black: #000000;
+  --black-dark: #1a1a1a;
+  --white: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Animações personalizadas */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+@keyframes carousel {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.animate-fadeInLeft {
+  animation: fadeInLeft 0.8s ease-out;
+}
+
+.animate-fadeInRight {
+  animation: fadeInRight 0.8s ease-out;
+}
+
+.animate-pulse-custom {
+  animation: pulse 2s infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  background-size: 200px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Scroll reveal animation */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@layer components {
+  /* Botões animados */
+  .btn-primary {
+    @apply bg-gradient-to-r from-rose-500 to-pink-500 text-white px-8 py-4 rounded-full font-semibold no-underline inline-block transition-all duration-300 relative overflow-hidden border-none cursor-pointer shadow-lg;
+  }
+
+  .btn-primary:hover {
+    @apply -translate-y-0.5;
+    box-shadow: 0 15px 35px rgba(244, 63, 94, 0.4);
+  }
+
+  .btn-primary:before {
+    content: '';
+    @apply absolute top-0 -left-full w-full h-full;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+  }
+
+  .btn-primary:hover:before {
+    @apply left-full;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent text-rose-500 px-8 py-4 border-2 border-rose-500 rounded-full font-semibold no-underline inline-block transition-all duration-300 cursor-pointer;
+  }
+
+  .btn-secondary:hover {
+    @apply bg-rose-500 text-white -translate-y-0.5 shadow-lg;
+  }
+
+  /* Gradientes personalizados */
+  .gradient-rose-pink {
+    @apply bg-gradient-to-r from-rose-500 to-pink-500;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-bg-rose-pink {
+    @apply bg-gradient-to-br from-rose-50 to-pink-50;
+  }
+
+  .gradient-bg-dark {
+    @apply bg-gradient-to-br from-gray-900 to-black-dark;
+  }
+
+  /* Cards com hover effect */
+  .card-hover {
+    @apply transition-all duration-300 rounded-2xl overflow-hidden shadow-lg;
+  }
+
+  .card-hover:hover {
+    @apply -translate-y-2.5;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+  }
+
+  /* Carrossel contínuo */
+  .carousel-container {
+    @apply overflow-hidden relative;
+  }
+
+  .carousel-track {
+    @apply flex;
+    animation: carousel 30s linear infinite;
+  }
+
+  .carousel-track:hover {
+    animation-play-state: paused;
+  }
+
+  /* Textos personalizados */
+  .text-gradient {
+    @apply bg-gradient-to-r from-rose-500 to-pink-500;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  }
+
+  /* Animações adicionais */
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-carousel {
+    animation: carousel 30s linear infinite;
+  }
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .btn-primary, .btn-secondary {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
 }
