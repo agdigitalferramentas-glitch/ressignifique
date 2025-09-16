@@ -51,9 +51,9 @@ export const CursoCompletoSection = () => (
                     <p className="text-lg text-gray-700 mb-6">
                         Além de conviver com os terríveis sintomas da menopausa, você lida diariamente com informações sem embasamento científico, que não resolvem o problema e te deixam ainda mais confusa sobre o que fazer para acabar com os sintomas.
                     </p>
-                    <p className="text-lg text-gray-700 mb-6">
-                        Ora te dizem que você precisa aceitar, que "menopausa é assim mesmo", e ora te vendem pílulas milagrosas que prometem mundos e fundos.
-                    </p>
+          <p className="text-lg text-gray-700 mb-6">
+            Ora te dizem que você precisa aceitar, que &ldquo;menopausa é assim mesmo&rdquo;, e ora te vendem pílulas milagrosas que prometem mundos e fundos.
+          </p>
                     <p className="text-lg text-gray-700 mb-8">
                         Você precisa de informações confiáveis, de quem é especialista em menopausa e climatério.
                     </p>
@@ -94,9 +94,9 @@ export const ModulosSection = () => {
                     </div>
                 </ScrollReveal>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {modulos.map((modulo, index) => (
-                        <ScrollReveal key={modulo.id}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {modulos.map((modulo) => (
+            <ScrollReveal key={modulo.id}>
                             <div className="card-hover bg-white p-8 rounded-3xl shadow-xl border border-rose-100 hover:border-rose-300 transition-all duration-300">
                                 <div className="text-center">
                                     <div className="w-20 h-20 bg-gradient-to-br from-rose-500 to-pink-500 rounded-full flex items-center justify-center text-white font-bold text-2xl mx-auto mb-6 animate-float">

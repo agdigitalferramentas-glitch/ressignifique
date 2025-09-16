@@ -1,13 +1,11 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
-import {
-  CursoCompletoSection,
-  ModulosSection,
-  EspecialistasSection,
-  CallToActionSection,
+import { 
+  CursoCompletoSection, 
+  EspecialistasSection, 
+  CallToActionSection, 
   BeneficiosSection,
-  ScrollReveal
+  ScrollReveal 
 } from '../components/Sections';
 import { CarouselModulos } from '../components/CarouselModulos';
 import { PlanosSection } from '../components/PlanosSection';
